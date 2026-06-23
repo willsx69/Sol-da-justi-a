@@ -4,7 +4,6 @@ import { NavLink } from 'react-router-dom';
 const TABS = [
   { path: '/', label: 'Início' },
   { path: '/menu', label: 'Cardápio' },
-  { path: '/contato', label: 'Contato' },
 ];
 
 function Navbar() {
@@ -14,7 +13,7 @@ function Navbar() {
     <nav className="navbar">
       <div className="navbar-inner">
         <NavLink to="/" className="navbar-logo" end>
-          🍕
+          <img src="/logo.png" alt="Pizza Sol da Justiça" className="navbar-logo-img" />
         </NavLink>
 
         <button

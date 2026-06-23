@@ -1,18 +1,21 @@
+import { FaWhatsapp, FaInstagram } from 'react-icons/fa';
+import { FiMail } from 'react-icons/fi';
+
 function Footer() {
   return (
     <footer className="footer">
       <div className="footer-inner">
         <div className="footer-links">
-          <a href="https://wa.me/5511999999999" target="_blank" rel="noopener noreferrer" className="footer-link">
-            <span className="footer-icon">💬</span>
+          <a href="https://wa.me/559285939717" target="_blank" rel="noopener noreferrer" className="footer-link">
+            <FaWhatsapp className="footer-icon" />
             WhatsApp
           </a>
           <a href="mailto:contato@pizzasoldajustica.com.br" className="footer-link">
-            <span className="footer-icon">✉️</span>
+            <FiMail className="footer-icon" />
             Email
           </a>
-          <a href="https://instagram.com/pizzasoldajustica" target="_blank" rel="noopener noreferrer" className="footer-link">
-            <span className="footer-icon">📷</span>
+          <a href="https://www.instagram.com/pizzariasoldajustica/" target="_blank" rel="noopener noreferrer" className="footer-link">
+            <FaInstagram className="footer-icon" />
             Instagram
           </a>
         </div>
